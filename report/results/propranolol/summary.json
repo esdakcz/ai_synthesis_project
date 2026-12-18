@@ -1,0 +1,11 @@
+{
+  "target": "propranolol",
+  "route_model": "AiZynthFinder",
+  "route_status": "success",
+  "number_of_steps": 1,
+  "selected_route_file": "route_reactions.json",
+  "condition_status": "not_available",
+  "yield_status": "not_available",
+  "yield_applicable_as_prediction": false,
+  "report_policy": "Do not fabricate condition or yield numbers. Report unavailable models and reasons."
+}

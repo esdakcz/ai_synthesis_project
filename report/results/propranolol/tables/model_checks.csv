@@ -1,0 +1,7 @@
+﻿model,role,status,applicable_as_yield_prediction,reason
+AiZynthFinder,route,success,,
+SynthEx,route,failed,,offline checkpoint/API issue
+ASKCOS,conditions,not_available,,service unavailable
+Parrot,conditions,not_available,,package/checkpoint unavailable
+RXN Yield,yield,not_available,false,package/checkpoint unavailable
+DRFP,fingerprint/yield support,success_fingerprint_only,false,fingerprint saved to raw/drfp_route_fingerprints.json; no validated regression model

@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-12-17T09:46:49.841065+00:00",
+  "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "models": {
+    "aizynthfinder": {
+      "module": "aizynthfinder",
+      "importable": true
+    },
+    "synthex": {
+      "module": "synthex",
+      "importable": true
+    },
+    "askcos": {
+      "module": "askcos",
+      "importable": false
+    },
+    "parrot": {
+      "module": "parrot",
+      "importable": false
+    },
+    "rxn_yields": {
+      "module": "rxn_yields",
+      "importable": false
+    },
+    "drfp": {
+      "module": "drfp",
+      "importable": false
+    }
+  },
+  "cli": {
+    "aizynthcli": {
+      "command": "aizynthcli",
+      "found": false,
+      "help_exit_code": null
+    },
+    "synthex": {
+      "command": "synthex",
+      "found": false,
+      "help_exit_code": null
+    }
+  },
+  "policy": {
+    "drfp_is_not_a_yield_model": true,
+    "failed_models_are_not_replaced_with_fabricated_results": true
+  }
+}

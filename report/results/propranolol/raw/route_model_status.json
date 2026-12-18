@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-17T04:35:34.913562+00:00",
+  "target": {
+    "name": "propranolol",
+    "name_ko": "프로프라놀롤",
+    "smiles": "CC(C)NCC(O)COc1cccc2ccccc12"
+  },
+  "models": [
+    {
+      "model": "SynthEx",
+      "status": "failed",
+      "reason": "Offline replay demo failed with checkpoint digest mismatch: strategies.json. No API key was read or printed, and no route was fabricated."
+    },
+    {
+      "model": "AiZynthFinder",
+      "status": "success",
+      "result_file": "aizynth_route_success.json",
+      "reason": "A completed AiZynthFinder run is present and selected as the final route artifact. Earlier crash evidence is historical only."
+    }
+  ],
+  "policy": "No route is fabricated when a planner cannot run."
+}

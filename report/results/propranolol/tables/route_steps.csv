@@ -1,0 +1,2 @@
+﻿step,reaction_smiles,classification,policy_probability,precursors_in_stock
+1,[CH3:1][N:2][CH2:3][CH2:4][C:5][O:6][cH3:7]>>[CH3:1][N:2]1[CH2:3][CH2:4][C:5]1.[O:6][cH3:7],0.0 Unrecognized,0.6110000014305115,"True,True"

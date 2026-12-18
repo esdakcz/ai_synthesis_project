@@ -1,0 +1,25 @@
+{
+  "target": "propranolol",
+  "route_model": {
+    "model": "AiZynthFinder",
+    "status": "success",
+    "result": "raw/aizynth_route_success.json"
+  },
+  "condition_models": {
+    "ASKCOS": "not_available",
+    "Parrot": "not_available"
+  },
+  "yield_models": {
+    "RXN Yield": {
+      "status": "not_available",
+      "applicable_as_yield_prediction": false,
+      "reason": "Required package/checkpoint is unavailable."
+    },
+    "DRFP": {
+      "status": "not_available",
+      "applicable_as_yield_prediction": false,
+      "reason": "DRFP is a fingerprint method; no validated yield regression model is available."
+    }
+  },
+  "report_policy": "Do not fabricate condition or yield numbers. Report unavailable models and reasons."
+}

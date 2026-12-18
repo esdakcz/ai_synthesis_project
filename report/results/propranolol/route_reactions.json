@@ -1,0 +1,24 @@
+{
+  "source_model": "AiZynthFinder",
+  "source_file": "aizynth_route_success.json",
+  "selection": "first returned solved route",
+  "target_smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+  "number_of_steps": 1,
+  "steps": [
+    {
+      "step": 1,
+      "reaction_smiles": "[CH3:1][N:2][CH2:3][CH2:4][C:5][O:6][cH3:7]>>[CH3:1][N:2]1[CH2:3][CH2:4][C:5]1.[O:6][cH3:7]",
+      "mapped_reaction_smiles": "[CH3:1][CH:2]([CH3:3])[NH:4][CH2:5][CH:6]([OH:7])[CH2:8][O:9][c:10]1[cH:11][cH:12][cH:13][c:14]2[cH:15][cH:16][cH:17][cH:18][c:19]12>>[CH3:1][CH:2]([CH3:3])[N:4]1[CH2:5][CH:6]([OH:7])[CH2:8]1.[OH:9][c:10]1[cH:11][cH:12][cH:13][c:14]2[cH:15][cH:16][cH:17][cH:18][c:19]12",
+      "classification": "0.0 Unrecognized",
+      "policy_probability": 0.6110000014305115,
+      "precursors": [
+        "CC(C)N1CC(O)C1",
+        "Oc1cccc2ccccc12"
+      ],
+      "precursors_in_stock": [
+        true,
+        true
+      ]
+    }
+  ]
+}

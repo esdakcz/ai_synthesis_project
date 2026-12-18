@@ -1,0 +1,31 @@
+{
+  "target": "propranolol",
+  "route_file": "route_reactions.json",
+  "steps": [
+    {
+      "step": 1,
+      "reaction_smiles": "[CH3:1][N:2][CH2:3][CH2:4][C:5][O:6][cH3:7]>>[CH3:1][N:2]1[CH2:3][CH2:4][C:5]1.[O:6][cH3:7]",
+      "models": {
+        "ASKCOS": {
+          "status": "not_run",
+          "reason": "ASKCOS context recommender service is not available locally."
+        },
+        "Parrot": {
+          "status": "not_run",
+          "reason": "Parrot inference package/checkpoint is not available locally."
+        },
+        "RXN Yield": {
+          "status": "not_run",
+          "reason": "RXN Yield package/checkpoint is not available locally."
+        },
+        "DRFP": {
+          "status": "success_fingerprint_only",
+          "result_file": "drfp_route_fingerprints.json",
+          "reason": "DRFP package and a validated yield regression checkpoint are not available locally.",
+          "interpretation": "DRFP alone is a reaction fingerprint, not a yield predictor."
+        }
+      }
+    }
+  ],
+  "policy": "No condition or yield value was fabricated from the reference project."
+}

@@ -1,0 +1,23 @@
+{
+  "target": "propranolol",
+  "timestamp": "2026-12-17",
+  "conditions": {
+    "selected_model": null,
+    "status": "not_run",
+    "candidates": [],
+    "reason": "ASKCOS and Parrot are not importable in the existing environment; no local checkpoint or service was available."
+  },
+  "component_compatibility": {
+    "status": "not_assessed",
+    "reason": "No model-generated condition candidate exists to assess; no compatibility claim is inferred from the retrosynthetic disconnection."
+  },
+  "yield": {
+    "selected_model": null,
+    "status": "not_run",
+    "predicted_yield": null,
+    "training_reaction_family_checked": false,
+    "reason": "RXN Yield is not importable and no checkpoint/training reaction family is available. DRFP is fingerprint-only and is not a yield model."
+  },
+  "wet_lab": {"performed": false, "measured_yield": null},
+  "evidence": ["model_preflight_current.json", "route_reactions.json", "failures_current.md"]
+}
